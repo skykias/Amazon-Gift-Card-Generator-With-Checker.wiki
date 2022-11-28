@@ -1,6 +1,8 @@
 Welcome to the Amazon-Gift-Card-Generator-With-Checker wiki!
 
 # Update Log
+v1.1 - *
+
 v1.0 - First Release
 
 # Progress
